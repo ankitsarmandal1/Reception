@@ -1,8 +1,12 @@
 # Reception
 
-Welcome. I'm Ankit Sarmandal, AI Solutions Architect and payments specialist in Sydney. I design agentic and deterministic workflows and architectures, on 25 years in card issuing and acquiring.
+I'm Ankit Sarmandal, a seasoned payments technologist in Sydney. I know both sides of building a payment product, the technology and the business, and I have worked across all of it:
 
-This is the public floor. Come in and look around. The full systems are past Reception, and I'm happy to walk you through them.
+- **Technology:** frontend, backend, middleware, internal and external interfaces, and UI/UX
+- **Build and support:** solution design, development, testing and production support
+- **Risk and regulation:** regulation, compliance, fraud, and risk, controls and mitigation
+- **People:** stakeholders, customers, clients and vendors, with customer support and training
+- **Delivery:** timelines, resourcing, releases, implementation, post-implementation, defects and handovers
 
 ## Live now
 
