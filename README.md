@@ -1,12 +1,11 @@
 # Reception
 
-I'm Ankit Sarmandal, a payments technologist in Sydney. For 25 years I have built, delivered and supported payment products, on both the technology and the business side.
+I am a seasoned payments technocrat. For 25 years I have sat on both sides of the table, technology and business, and answered to both.
 
-- **Technology:** frontend, backend, middleware, internal and external interfaces, and UI/UX
-- **Engineering:** solution design, development, testing and production support
-- **Risk and regulation:** regulatory change, compliance, fraud, and risk controls and mitigation
-- **People:** stakeholders, customers, clients and vendors, including customer support and training
-- **Delivery:** planning, resourcing, releases, implementation, defect management, post-implementation and handover
+- **Product and technology:** shaping solutions across frontend, backend, middleware, interfaces and UI/UX, from first design to life in production
+- **Regulation and risk:** evaluating what regulation and compliance demand of a product, what it takes to meet them, and the fraud and risk exposure that remains
+- **People:** balancing what stakeholders, customers, clients and vendors each need, when they don't need the same thing
+- **Delivery:** steering timelines, resources and releases through defects, implementation and handover
 
 **Learnings:**
 
