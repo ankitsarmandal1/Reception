@@ -1,11 +1,12 @@
 # Reception
 
-I am a seasoned payments technocrat. For 25 years I have sat on both sides of the table, technology and business, and answered to both.
+I am Ankit Sarmandal, a seasoned payments technocrat in Sydney. For 25 years I have sat on both sides of the table, technology and business, and answered to both.
 
-- **Product and technology:** shaping solutions across frontend, backend, middleware, interfaces and UI/UX, from first design to life in production
-- **Regulation and risk:** evaluating what regulation and compliance demand of a product, what it takes to meet them, and the fraud and risk exposure that remains
-- **People:** balancing what stakeholders, customers, clients and vendors each need, when they don't need the same thing
-- **Delivery:** steering timelines, resources and releases through defects, implementation and handover
+- **Product and technology:** shaping solutions across frontend, backend, middleware, internal and external interfaces, and UI/UX
+- **Build and support:** taking products from solution design through development and testing, and standing behind them in production support
+- **Regulation and risk:** evaluating what regulation and compliance demand of a product, what it takes to meet them, the fraud and risk exposure that remains, and the controls and mitigation that contain it
+- **People:** balancing what stakeholders, customers, clients and vendors each need, when they don't need the same thing, and carrying them through with training and customer support
+- **Delivery:** steering timelines, resourcing, releases and implementations, through defects and post-implementation, to handover
 
 **Learnings:**
 
