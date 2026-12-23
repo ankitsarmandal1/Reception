@@ -12,6 +12,9 @@ I am Ankit Sarmandal, a seasoned payments technocrat in Sydney. For 25 years I h
 
 1. Coding and writing are skills. Delivering expections, and more importantly designing for paths that will not be just unhappy but sad and angry, comes only from experience and an acquired mindset.
 2. Keeping things simple and minimalist is not only an aesthetic choice. It is a strategy for better outcomes, especially on tough challenges.
+3. Documentation is crucial to a successful delivery, whatever the size of the project. It is also a double-edged sword. Managed poorly, it becomes ineffective and unproductive: a liability that drains resources and gives no valuable data or reporting to anyone, from executors to planners, watchers and providers. It needs someone who can see the bigger picture and the smallest detail at the same time.
+
+   It starts with project scope and definition, and an unambiguous understanding of where we are, where we want to be and how we plan to get there: what we have, what we need and what we may face. Then it breaks that down into functions, with their requirements, dependencies, journey and traceability. And it keeps room for fallbacks, pullbacks, iterations, delays and even diversions.
 
 **Today:** Payments taught me that every outcome must be correct, traceable and owned. For the last year I have brought that standard to AI, delivering agentic solutions with deterministic outcomes.
 
