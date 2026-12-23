@@ -8,7 +8,12 @@ I'm Ankit Sarmandal, a payments technologist in Sydney. For 25 years I have buil
 - **People:** stakeholders, customers, clients and vendors, including customer support and training
 - **Delivery:** planning, resourcing, releases, implementation, defect management, post-implementation and handover
 
-**Today:** Payments taught me that every outcome must be correct, traceable and owned. For the last year I have brought that standard to AI, delivering agentic solutions with deterministic outcomes. I am still learning, still experimenting, and delivering as I go.
+**Learnings:**
+
+1. Coding and writing are skills you can learn. Delivering on expectations, in a way that lasts, comes only from experience and an acquired mindset, especially when the paths are not just unhappy but sad and angry.
+2. Keeping things simple and minimalist is not only an aesthetic choice. It is a strategy for better outcomes, especially on tough challenges.
+
+**Today:** Payments taught me that every outcome must be correct, traceable and owned. For the last year I have brought that standard to AI, delivering agentic solutions with deterministic outcomes.
 
 Below is an overview of each project I am working on.
 
