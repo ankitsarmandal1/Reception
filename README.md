@@ -1,16 +1,16 @@
 # Reception
 
-I'm Ankit Sarmandal, a seasoned payments technologist in Sydney. I know both sides of building a payment product, the technology and the business, and I have worked across all of it:
+I'm Ankit Sarmandal, a payments technologist in Sydney. For 25 years I have built, delivered and supported payment products, on both the technology and the business side.
 
 - **Technology:** frontend, backend, middleware, internal and external interfaces, and UI/UX
-- **Build and support:** solution design, development, testing and production support
-- **Risk and regulation:** regulation, compliance, fraud, and risk, controls and mitigation
-- **People:** stakeholders, customers, clients and vendors, with customer support and training
-- **Delivery:** timelines, resourcing, releases, implementation, post-implementation, defects and handovers
+- **Engineering:** solution design, development, testing and production support
+- **Risk and regulation:** regulatory change, compliance, fraud, and risk controls and mitigation
+- **People:** stakeholders, customers, clients and vendors, including customer support and training
+- **Delivery:** planning, resourcing, releases, implementation, defect management, post-implementation and handover
 
-**Future:** For the last year, I have been using my extensive experience to provide agentic solutions with deterministic outcomes. I am learning, experimenting and delivering with AI now.
+**Today:** Payments taught me that every outcome must be correct, traceable and owned. For the last year I have brought that standard to AI, delivering agentic solutions with deterministic outcomes. I am still learning, still experimenting, and delivering as I go.
 
-Here, you will see an overview of each project I am working on.
+Below is an overview of each project I am working on.
 
 ## Live now
 
