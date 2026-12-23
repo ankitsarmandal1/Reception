@@ -8,6 +8,10 @@ I'm Ankit Sarmandal, a seasoned payments technologist in Sydney. I know both sid
 - **People:** stakeholders, customers, clients and vendors, with customer support and training
 - **Delivery:** timelines, resourcing, releases, implementation, post-implementation, defects and handovers
 
+**Future:** For the last year, I have been using my extensive experience to provide agentic solutions with deterministic outcomes. I am learning, experimenting and delivering with AI now.
+
+Here, you will see an overview of each project I am working on.
+
 ## Live now
 
 | System | What it is |
