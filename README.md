@@ -1,12 +1,12 @@
 # Reception
 
-I am Ankit Sarmandal, a seasoned payments technocrat in Sydney. For 25 years I have sat on both sides of the table, technology and business, and answered to both.
+I am Ankit Sarmandal, a seasoned payments technocrat in Sydney. For 25 years I have sat on both sides of the table, technology and business, and delivered to both.
 
 - **Product and technology:** shaping solutions across frontend, backend, middleware, internal and external interfaces, and UI/UX
-- **Build and support:** taking products from solution design through development and testing, and standing behind them in production support
-- **Regulation and risk:** evaluating what regulation and compliance demand of a product, what it takes to meet them, the fraud and risk exposure that remains, and the controls and mitigation that contain it
-- **Stakeholders:** balancing what each one needs, when they don't need the same thing: build, regulation, compliance, risk control and mitigation, fraud, solution design, development, testing, production support, customer support, training, vendors, customers and clients
-- **Delivery:** steering timelines, resourcing, releases and implementations, through defects and post-implementation, to handover
+- **Build and support:** taking products from solution design through development and testing cycles, and implementations through releases, and standing behind them in production support
+- **Regulation and risk:** anticipating and accommodating regulation and compliance needs, the fraud and risk exposures, and putting controls and mitigation plans in place to contain them
+- **Stakeholders:** balancing what each one needs, wants and wishes: build, regulation, compliance, risk control and mitigation, fraud, solution design, development, testing, production support, customer support, training, vendors, customers and clients
+- **Delivery:** managing timelines, resourcing, releases and implementations, through defect management and post-implementation strategies, to handovers
 
 **Learnings:**
 
