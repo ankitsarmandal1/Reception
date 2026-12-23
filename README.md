@@ -10,7 +10,7 @@ I am Ankit Sarmandal, a seasoned payments technocrat in Sydney. For 25 years I h
 
 **Learnings:**
 
-1. Coding and writing are skills you can learn. Delivering what was expected, and making it last when the delivery path is not just unhappy but sad and angry, comes only from experience and an acquired mindset.
+1. Coding and writing are skills. Delivering expections, and more importantly designing for paths that will not be just unhappy but sad and angry, comes only from experience and an acquired mindset.
 2. Keeping things simple and minimalist is not only an aesthetic choice. It is a strategy for better outcomes, especially on tough challenges.
 
 **Today:** Payments taught me that every outcome must be correct, traceable and owned. For the last year I have brought that standard to AI, delivering agentic solutions with deterministic outcomes.
