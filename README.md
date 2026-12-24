@@ -316,7 +316,7 @@ A payment terminal ties a person to a spot. Somebody stands at the counter to ty
 
 **The Platform behind it**
 
-- **A graph, built inside DynamoDB:** more than 7,000 brands and 70,000 menu items, connected to suburbs, streets, cuisines, dishes and ingredients. A graph database charges by the hour even when nobody is using it. Every question GlassLeaf asks is one step from a record to its neighbours, and DynamoDB answers that well for much less.
+- **A graph, built inside DynamoDB:** more than 7,000 brands and 70,000 menu items, connected to suburbs, streets, cuisines, dishes and ingredients. I started on Amazon Neptune, and the first month's bill was $150, because a graph database charges by the hour even when nobody is using it. I switched it off immediately, but kept the graph design and rebuilt it in a single DynamoDB table, which is billed by use instead. Every question GlassLeaf asks is one step from a record to its neighbours, and DynamoDB answers that well for much less.
 - **Specialist agents:** 30 of them, one for each cuisine or category, from coffee to Sri Lankan. They read real menus from the web and record what they find. One run across 42 venues cost about US$2 per 1,000 menu lines.
 
 **Technical Features**
